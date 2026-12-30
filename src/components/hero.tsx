@@ -171,7 +171,11 @@ const Hero: React.FC = () => {
                 
                 <div className="relative w-full h-full rounded-[21px] overflow-hidden bg-gradient-to-br from-slate-900 to-slate-950">
                   <img
+<<<<<<< HEAD
                     src="/IMG_2739.jpg"
+=======
+                    src="IMG_2739.jpg"
+>>>>>>> e99bc1c (changin hero)
                     alt="Hpone Marn"
                     className="w-full h-full object-cover object-top scale-105 group-hover:scale-110 transition-all duration-700 ease-out"
                   />
