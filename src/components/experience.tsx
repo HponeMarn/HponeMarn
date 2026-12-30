@@ -9,8 +9,16 @@ type ExperienceItem = {
 };
 
 const EXPERIENCES: ExperienceItem[] = [
+      {
+    year: "Oct 2026 - Present",
+    title: "Java Developer",
+    company: "MSIS Company",
+    description:
+      "Built Hospital System Information application using Spring Boot and Angular. Designed and implemented REST APIs for patient management, appointment scheduling, and billing. Optimized database migration and improved system performance.",
+    tags: ["Java", "Spring Boot", "Angular", "MySQL"],
+  },
     {
-    year: "2025 - Present",
+    year: "2025 - Sept 2026",
     title: "Full Stack Developer",
     company: "MIT Company",
     description:
